@@ -133,6 +133,7 @@ if __name__ == "__main__":
 La interfaz presenta un diseño responsivo que adapta las tarjetas de productos al ancho de la ventana gracias al uso de `ft.Row(wrap=True)`.
 
 - **Vista General:** Encabezado "TECNOSHOP" seguido de la cuadrícula de productos.
-- **Detalle de Tarjeta:** Imagen superior, título en negrita, descripción breve, precio en color verde y botones de acción (Favorito y Agregar).
+- <img width="1915" height="876" alt="image" src="https://github.com/user-attachments/assets/f316d921-3e25-41ee-bfdb-ea07245a328e" />
 
-*(Nota: Para completar la documentación física, se deben adjuntar las capturas de pantalla de la ejecución local del proyecto en esta sección).*
+- **Detalle de Tarjeta:** Imagen superior, título en negrita, descripción breve, precio en color verde y botones de acción (Favorito y Agregar).
+- <img width="660" height="526" alt="image" src="https://github.com/user-attachments/assets/5d0e3f18-77bb-4e22-9679-79305ee30aa2" />
